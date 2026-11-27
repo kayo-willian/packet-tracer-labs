@@ -1,6 +1,6 @@
 # Lab 03 — Branch and Headquarters (Inter Site Communication)
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/03-interconnection-of-branch-with-central-server.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/03-interconnection-of-branch-with-central-server.pkt) · [Previous lab](../02-three-networks-two-routers/README.md) · [Next lab](../04-dns-server/README.md)
 
 ## Objective
 Simulate communication between two sites, a Branch office and a

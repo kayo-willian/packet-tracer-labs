@@ -1,6 +1,6 @@
 # Lab 02 — Three Networks, Two Routers (Static Routing)
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/02-three-networks-two-routers.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/02-tres-redes-dois-roteadores/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/02-three-networks-two-routers.pkt) · [Previous lab](../01-two-networks-one-router/README.md) · [Next lab](../03-interconnection-of-branch-with-central-server/README.md)
 
 ## Objective
 Connect three separate networks through two routers, using a static route

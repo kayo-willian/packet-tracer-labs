@@ -1,6 +1,6 @@
 # Lab 01 — Two Networks, One Router
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/01-two-networks-one-router.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/01-duas-redes-um-roteador/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/01-two-networks-one-router.pkt) · [Next lab](../02-three-networks-two-routers/README.md)
 
 ## Objective
 Connect two PCs on different networks (192.168.1.0/24 and 192.168.2.0/24)

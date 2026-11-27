@@ -1,22 +1,22 @@
 # Packet Tracer lab files
 
-[Repository overview](../README.md)
+[Repository overview](../README.md) · [Português (Brasil)](../pt-BR/docs/README.md)
 
 ## Documented labs
 
-| Lab | Notes and topology | Simulation |
-| --- | --- | --- |
-| 01 | [Two Networks, One Router](labs/01-two-networks-one-router/README.md) | [Open .pkt](../simulations/01-two-networks-one-router.pkt) |
-| 02 | [Three Networks, Two Routers](labs/02-three-networks-two-routers/README.md) | [Open .pkt](../simulations/02-three-networks-two-routers.pkt) |
-| 03 | [Branch and Headquarters](labs/03-interconnection-of-branch-with-central-server/README.md) | [Open .pkt](../simulations/03-interconnection-of-branch-with-central-server.pkt) |
-| 04 | [DNS Server](labs/04-dns-server/README.md) | [Open .pkt](../simulations/04-dns-server.pkt) |
-| 05 | [Subnetting, DNS and Web Server](labs/05-subnetting-dns-and-web-server/README.md) | [Open .pkt](../simulations/05-subnetting-dns-and-web-server.pkt) |
-| 06 | [VLANs with Router on a Stick](labs/06-vlan-router-on-a-stick/README.md) | [Open .pkt](../simulations/06-vlan-router-on-a-stick.pkt) |
-| 07 | [TechNova Solutions](labs/07-technova-solutions/README.md) | [Open .pkt](../simulations/07-technova-solutions.pkt) |
-| 08 | [OSPF Across 4 Cities (Ring Topology)](labs/08-ospf/README.md) | [Open .pkt](../simulations/08-ospf.pkt) |
-| 09 | [OSPF Multi-Area Network Between Two Simulated Sites](labs/09-ospf-multi-area-network-between-two-simulated-sites/README.md) | [Open .pkt](../simulations/09-ospf-multi-area-network-between-two-simulated-sites.pkt) |
-| 10 | [Network Address Translation (NAT)](labs/10-nat/README.md) | [Open .pkt](../simulations/10-nat.pkt) |
-| 11 | [Pará State OSPF Backbone (10-Site Ring Topology)](labs/11-para-state-ospf-backbone/README.md) | [Open .pkt](../simulations/11-para-state-ospf-backbone.pkt) |
+| Lab | Notes and topology | Simulation | PT-BR |
+| --- | --- | --- | --- |
+| 01 | [Two Networks, One Router](labs/01-two-networks-one-router/README.md) | [Open .pkt](../simulations/01-two-networks-one-router.pkt) | [PT-BR](../pt-BR/docs/laboratorios/01-duas-redes-um-roteador/README.md) |
+| 02 | [Three Networks, Two Routers](labs/02-three-networks-two-routers/README.md) | [Open .pkt](../simulations/02-three-networks-two-routers.pkt) | [PT-BR](../pt-BR/docs/laboratorios/02-tres-redes-dois-roteadores/README.md) |
+| 03 | [Branch and Headquarters](labs/03-interconnection-of-branch-with-central-server/README.md) | [Open .pkt](../simulations/03-interconnection-of-branch-with-central-server.pkt) | [PT-BR](../pt-BR/docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) |
+| 04 | [DNS Server](labs/04-dns-server/README.md) | [Open .pkt](../simulations/04-dns-server.pkt) | Pending (EN) |
+| 05 | [Subnetting, DNS and Web Server](labs/05-subnetting-dns-and-web-server/README.md) | [Open .pkt](../simulations/05-subnetting-dns-and-web-server.pkt) | Pending (EN) |
+| 06 | [VLANs with Router on a Stick](labs/06-vlan-router-on-a-stick/README.md) | [Open .pkt](../simulations/06-vlan-router-on-a-stick.pkt) | Pending (EN) |
+| 07 | [TechNova Solutions](labs/07-technova-solutions/README.md) | [Open .pkt](../simulations/07-technova-solutions.pkt) | Pending (EN) |
+| 08 | [OSPF Across 4 Cities (Ring Topology)](labs/08-ospf/README.md) | [Open .pkt](../simulations/08-ospf.pkt) | Pending (EN) |
+| 09 | [OSPF Multi-Area Network Between Two Simulated Sites](labs/09-ospf-multi-area-network-between-two-simulated-sites/README.md) | [Open .pkt](../simulations/09-ospf-multi-area-network-between-two-simulated-sites.pkt) | Pending (EN) |
+| 10 | [Network Address Translation (NAT)](labs/10-nat/README.md) | [Open .pkt](../simulations/10-nat.pkt) | Pending (EN) |
+| 11 | [Pará State OSPF Backbone (10-Site Ring Topology)](labs/11-para-state-ospf-backbone/README.md) | [Open .pkt](../simulations/11-para-state-ospf-backbone.pkt) | Pending (EN) |
 
 ## Additional simulations
 
@@ -32,3 +32,7 @@ These eight files were archived separately from the numbered lab notes. Their or
 | `servidor dns.pkt` | [dns-server.pkt](../simulations/additional/dns-server.pkt) |
 | `stp.pkt` | [stp.pkt](../simulations/additional/stp.pkt) |
 | `switchL3.pkt` | [layer-3-switch.pkt](../simulations/additional/layer-3-switch.pkt) |
+
+## References
+
+[Learning roadmap](learning-roadmap.md) · [Technical reference](technical-reference.md)
