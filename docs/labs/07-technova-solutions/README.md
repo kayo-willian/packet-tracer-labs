@@ -1,6 +1,6 @@
 # Lab 07 — TechNova Solutions, Corporate Network
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/07-technova-solutions.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/07-technova-solutions/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/07-technova-solutions.pkt) · [Previous lab](../06-vlan-router-on-a-stick/README.md) · [Next lab](../08-ospf/README.md)
 
 [IP Addressing](#ip-addressing) · [VLAN Configuration](#vlan-configuration) · [Static Routing](#static-routing) · [Troubleshooting](#troubleshooting) · [Verification](#verification)
 

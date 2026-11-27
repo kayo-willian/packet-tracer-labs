@@ -1,6 +1,6 @@
 # Lab 03 — Filial e matriz (comunicação entre unidades)
 
-[English](../../../../docs/labs/03-interconnection-of-branch-with-central-server/README.md) · [Índice dos laboratórios](../../README.md) · [Repositório](../../../README.md) · [Simulação Packet Tracer](../../../../simulations/03-interconnection-of-branch-with-central-server.pkt) · [Laboratório anterior](../02-tres-redes-dois-roteadores/README.md) · [Próximo laboratório (EN)](../../../../docs/labs/04-dns-server/README.md)
+[English](../../../../docs/labs/03-interconnection-of-branch-with-central-server/README.md) · [Índice dos laboratórios](../../README.md) · [Repositório](../../../README.md) · [Simulação Packet Tracer](../../../../simulations/03-interconnection-of-branch-with-central-server.pkt) · [Laboratório anterior](../02-tres-redes-dois-roteadores/README.md) · [Próximo laboratório](../04-servidor-dns/README.md)
 
 ## Objetivo
 Simular a comunicação entre duas unidades, uma filial e uma

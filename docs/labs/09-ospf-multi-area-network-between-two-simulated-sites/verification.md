@@ -1,6 +1,6 @@
 # Lab 09 — Verification transcript
 
-[Lab notes](README.md) · [Original DOCX](../../../resources/09-ospf-multi-area-network-between-two-simulated-sites/verification.docx)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/verificacao.md) · [Lab notes](README.md) · [Original DOCX](../../../resources/09-ospf-multi-area-network-between-two-simulated-sites/verification.docx)
 
 ## Router 1
 

@@ -1,6 +1,6 @@
 # Lab 06 — VLANs with Router on a Stick
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/06-vlan-router-on-a-stick.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/06-vlan-router-on-a-stick/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/06-vlan-router-on-a-stick.pkt) · [Previous lab](../05-subnetting-dns-and-web-server/README.md) · [Next lab](../07-technova-solutions/README.md)
 
 ## Objective
 Learn VLANs for the first time, dividing a single switch into two logical

@@ -1,6 +1,6 @@
 # Lab 08 — Verification transcript
 
-[Lab notes](README.md) · [Original DOCX](../../../resources/08-ospf/verification.docx)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/08-ospf/verificacao.md) · [Lab notes](README.md) · [Original DOCX](../../../resources/08-ospf/verification.docx)
 
 ## Router 1
 

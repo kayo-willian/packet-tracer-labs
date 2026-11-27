@@ -14,12 +14,12 @@
 
 ## Configuração e verificação OSPF
 
-Os laboratórios 08 e 09 incluem registros separados de configuração e verificação, além dos documentos Word originais preservados. Nesta etapa os registros Markdown estão em inglês.
+Os laboratórios 08 e 09 incluem registros separados de configuração e verificação, além dos documentos Word originais preservados. Os registros Markdown estão disponíveis nos dois idiomas, com as transcrições originais de console preservadas integralmente.
 
-| Lab | Configuração (EN) | Verificação (EN) |
+| Lab | Configuração | Verificação |
 | --- | --- | --- |
-| 08 | [configuration.md](../../docs/labs/08-ospf/configuration.md) | [verification.md](../../docs/labs/08-ospf/verification.md) |
-| 09 | [configuration.md](../../docs/labs/09-ospf-multi-area-network-between-two-simulated-sites/configuration.md) | [verification.md](../../docs/labs/09-ospf-multi-area-network-between-two-simulated-sites/verification.md) |
+| 08 | [configuracao.md](laboratorios/08-ospf/configuracao.md) | [verificacao.md](laboratorios/08-ospf/verificacao.md) |
+| 09 | [configuracao.md](laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/configuracao.md) | [verificacao.md](laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/verificacao.md) |
 
 ## Limites e preservação
 

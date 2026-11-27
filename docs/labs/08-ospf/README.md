@@ -1,6 +1,6 @@
 # Lab 08 — OSPF Single Area Network Across 4 Simulated Cities
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/08-ospf.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/08-ospf/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/08-ospf.pkt) · [Previous lab](../07-technova-solutions/README.md) · [Next lab](../09-ospf-multi-area-network-between-two-simulated-sites/README.md)
 
 [IP Addressing Table](#ip-addressing-table) · [OSPF Configuration](#ospf-configuration) · [Verification](#verification) · [Original console records](#original-console-records)
 

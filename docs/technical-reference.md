@@ -14,9 +14,9 @@
 
 ## OSPF configuration and verification
 
-Labs 08 and 09 include separate configuration and verification records alongside the preserved original Word documents. At this stage the Markdown records are in English.
+Labs 08 and 09 include separate configuration and verification records alongside the preserved original Word documents. The Markdown records are available in both languages, with the original console transcripts preserved verbatim.
 
-| Lab | Configuration (EN) | Verification (EN) |
+| Lab | Configuration | Verification |
 | --- | --- | --- |
 | 08 | [configuration.md](labs/08-ospf/configuration.md) | [verification.md](labs/08-ospf/verification.md) |
 | 09 | [configuration.md](labs/09-ospf-multi-area-network-between-two-simulated-sites/configuration.md) | [verification.md](labs/09-ospf-multi-area-network-between-two-simulated-sites/verification.md) |

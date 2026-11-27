@@ -1,6 +1,6 @@
 # Lab 08 — Configuration transcript
 
-[Lab notes](README.md) · [Original DOCX](../../../resources/08-ospf/configuration.docx)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/08-ospf/configuracao.md) · [Lab notes](README.md) · [Original DOCX](../../../resources/08-ospf/configuration.docx)
 
 ## Switch 1 (Santarém)
 

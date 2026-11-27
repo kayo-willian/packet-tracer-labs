@@ -1,6 +1,6 @@
 # Lab 09 — OSPF Multi-Area Network Between Two Simulated Sites
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/09-ospf-multi-area-network-between-two-simulated-sites.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/09-ospf-multi-area-network-between-two-simulated-sites.pkt) · [Previous lab](../08-ospf/README.md) · [Next lab](../10-nat/README.md)
 
 [OSPF Area Design](#ospf-area-design) · [Device Configuration](#device-configuration) · [Verification](#verification) · [Original console records](#original-console-records)
 

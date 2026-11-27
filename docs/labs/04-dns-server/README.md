@@ -1,6 +1,6 @@
 # Lab 04 — DNS Resolution with a Web Server
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/04-dns-server.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/04-servidor-dns/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/04-dns-server.pkt) · [Previous lab](../03-interconnection-of-branch-with-central-server/README.md) · [Next lab](../05-subnetting-dns-and-web-server/README.md)
 
 ## Objective
 Set up a DNS server so a PC can reach a website by typing its domain name

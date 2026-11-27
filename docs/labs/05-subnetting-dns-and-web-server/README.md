@@ -1,6 +1,6 @@
 # Lab 05 — Subnetting, DNS and Web Server
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/05-subnetting-dns-and-web-server.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/05-sub-redes-dns-e-servidor-web/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/05-subnetting-dns-and-web-server.pkt) · [Previous lab](../04-dns-server/README.md) · [Next lab](../06-vlan-router-on-a-stick/README.md)
 
 ## Objective
 Practice subnetting for the first time using static addressing, dividing
@@ -173,7 +173,7 @@ separate slice of the same original `/24` block.
 ## What I learned
 - A `/28` mask creates blocks of 16 addresses each.
 - Every subnet has a network address, a broadcast address, and a usable
-  host range in between, none of which can be assigned to a device.
+  host range in between; the two reserved addresses cannot be assigned to a device.
 - `255.255.255.240` is the same thing as `/28`, just written differently.
 - `192.168.1.0/28` and `192.168.1.16/28` are two completely separate
   subnets, even though they come from the same `/24` block.

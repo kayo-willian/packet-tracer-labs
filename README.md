@@ -26,23 +26,23 @@ level of detail it has.
 
 [Lab files and additional simulations](docs/README.md)
 
-> Translation in stages: labs 01–03 have complete English and Brazilian Portuguese pairs. The remaining labs are available in English, with translations pending.
+> All 11 labs and the four supplementary OSPF records are available in full in English and Brazilian Portuguese. Simulations and evidence are shared.
 
 ## Labs
 
 | # | Topic | Concepts | PT-BR |
 |---|---|---|---|
-| 01 | [Two Networks, One Router](docs/labs/01-two-networks-one-router/README.md) | Routing, default gateway, DHCP, subnetting | [Portuguese](pt-BR/docs/laboratorios/01-duas-redes-um-roteador/README.md) |
-| 02 | [Three Networks, Two Routers](docs/labs/02-three-networks-two-routers/README.md) | Static routing, multiple routers, DHCP | [Portuguese](pt-BR/docs/laboratorios/02-tres-redes-dois-roteadores/README.md) |
-| 03 | [Branch and Headquarters](docs/labs/03-interconnection-of-branch-with-central-server/README.md) | Inter-site communication, static routing, DHCP, client/server | [Portuguese](pt-BR/docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) |
-| 04 | [DNS Server](docs/labs/04-dns-server/README.md) | DNS resolution, A record, static IP, HTTP service | Pending (EN) |
-| 05 | [Subnetting, DNS and Web Server](docs/labs/05-subnetting-dns-and-web-server/README.md) | Fixed-length subnetting (/28), static IP, DNS, HTTP/Web service | Pending (EN) |
-| 06 | [VLANs with Router on a Stick](docs/labs/06-vlan-router-on-a-stick/README.md) | VLAN, trunk, subinterfaces, dot1Q encapsulation | Pending (EN) |
-| 07 | [TechNova Solutions](docs/labs/07-technova-solutions/README.md) | VLAN, subnetting, branch and HQ, inter-site communication, DHCP | Pending (EN) |
-| 08 | [OSPF Across 4 Cities (Ring Topology)](docs/labs/08-ospf/README.md) | OSPF, VLAN, Router on a Stick, DHCP, ring topology, troubleshooting | Pending (EN) |
-| 09 | [OSPF Multi-Area Network Between Two Simulated Sites](docs/labs/09-ospf-multi-area-network-between-two-simulated-sites/README.md) | OSPF multi-area, Area 0, ABR, intra-area and inter-area routing, VLAN, Router on a Stick, DHCP, troubleshooting | Pending (EN) |
-| 10 | [Network Address Translation (NAT)](docs/labs/10-nat/README.md) | Static NAT, Dynamic NAT, PAT, NAT Overload, ACL, NAT Pool | Pending (EN) |
-| 11 | [Pará State OSPF Backbone (10-Site Ring Topology)](docs/labs/11-para-state-ospf-backbone/README.md) | OSPF single-area (10 routers), ring topology, VLAN, Router on a Stick, DHCP, NAT/PAT, default route redistribution, fault tolerance | Pending (EN) |
+| 01 | [Two Networks, One Router](docs/labs/01-two-networks-one-router/README.md) | Routing, default gateway, DHCP, subnetting | [PT-BR](pt-BR/docs/laboratorios/01-duas-redes-um-roteador/README.md) |
+| 02 | [Three Networks, Two Routers](docs/labs/02-three-networks-two-routers/README.md) | Static routing, multiple routers, DHCP | [PT-BR](pt-BR/docs/laboratorios/02-tres-redes-dois-roteadores/README.md) |
+| 03 | [Branch and Headquarters](docs/labs/03-interconnection-of-branch-with-central-server/README.md) | Inter-site communication, static routing, DHCP, client/server | [PT-BR](pt-BR/docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) |
+| 04 | [DNS Server](docs/labs/04-dns-server/README.md) | DNS resolution, A record, static IP, HTTP service | [PT-BR](pt-BR/docs/laboratorios/04-servidor-dns/README.md) |
+| 05 | [Subnetting, DNS and Web Server](docs/labs/05-subnetting-dns-and-web-server/README.md) | Fixed-length subnetting (/28), static IP, DNS, HTTP/Web service | [PT-BR](pt-BR/docs/laboratorios/05-sub-redes-dns-e-servidor-web/README.md) |
+| 06 | [VLANs with Router on a Stick](docs/labs/06-vlan-router-on-a-stick/README.md) | VLAN, trunk, subinterfaces, dot1Q encapsulation | [PT-BR](pt-BR/docs/laboratorios/06-vlan-router-on-a-stick/README.md) |
+| 07 | [TechNova Solutions](docs/labs/07-technova-solutions/README.md) | VLAN, subnetting, branch and HQ, inter-site communication, DHCP | [PT-BR](pt-BR/docs/laboratorios/07-technova-solutions/README.md) |
+| 08 | [OSPF Across 4 Cities (Ring Topology)](docs/labs/08-ospf/README.md) | OSPF, VLAN, Router on a Stick, DHCP, ring topology, troubleshooting | [PT-BR](pt-BR/docs/laboratorios/08-ospf/README.md) |
+| 09 | [OSPF Multi-Area Network Between Two Simulated Sites](docs/labs/09-ospf-multi-area-network-between-two-simulated-sites/README.md) | OSPF multi-area, Area 0, ABR, intra-area and inter-area routing, VLAN, Router on a Stick, DHCP, troubleshooting | [PT-BR](pt-BR/docs/laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/README.md) |
+| 10 | [Network Address Translation (NAT)](docs/labs/10-nat/README.md) | Static NAT, Dynamic NAT, PAT, NAT Overload, ACL, NAT Pool | [PT-BR](pt-BR/docs/laboratorios/10-nat/README.md) |
+| 11 | [Pará State OSPF Backbone (10-Site Ring Topology)](docs/labs/11-para-state-ospf-backbone/README.md) | OSPF single-area (10 routers), ring topology, VLAN, Router on a Stick, DHCP, NAT/PAT, default route redistribution, fault tolerance | [PT-BR](pt-BR/docs/laboratorios/11-backbone-ospf-do-para/README.md) |
 
 ## Additional documentation
 

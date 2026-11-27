@@ -14,7 +14,7 @@ Uma coleção crescente de laboratórios práticos de redes feitos no Cisco Pack
 Tracer enquanto aprendo os fundamentos de redes desde o início.
 
 Cada laboratório documenta a topologia, os passos de configuração, os problemas que
-entretanto encontrei e o que realmente aprendi ao resolvê-los,
+encontrei ao longo do caminho e o que realmente aprendi ao resolvê-los,
 não apenas a configuração final funcionando.
 
 ## Sobre a documentação
@@ -26,23 +26,23 @@ seu nível de detalhe.
 
 [Arquivos dos laboratórios e simulações adicionais](docs/README.md)
 
-> Tradução em etapas: os laboratórios 01–03 têm pares completos em inglês e português. Os demais continuam disponíveis em inglês, com tradução pendente.
+> Os 11 laboratórios e os quatro registros complementares de OSPF estão disponíveis integralmente em inglês e português brasileiro. As simulações e evidências são compartilhadas.
 
 ## Laboratórios
 
-| # | Tema | Conceitos | PT-BR |
+| # | Tema | Conceitos | EN |
 |---|---|---|---|
-| 01 | [Duas redes, um roteador](docs/laboratorios/01-duas-redes-um-roteador/README.md) | Roteamento, gateway padrão, DHCP, subdivisão de redes | [Português](docs/laboratorios/01-duas-redes-um-roteador/README.md) |
-| 02 | [Três redes, dois roteadores](docs/laboratorios/02-tres-redes-dois-roteadores/README.md) | Roteamento estático, múltiplos roteadores, DHCP | [Português](docs/laboratorios/02-tres-redes-dois-roteadores/README.md) |
-| 03 | [Filial e matriz](docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) | Comunicação entre unidades, roteamento estático, DHCP, cliente/servidor | [Português](docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) |
-| 04 | [Servidor DNS](../docs/labs/04-dns-server/README.md) | Resolução DNS, registro A, IP estático, serviço HTTP | Pendente (EN) |
-| 05 | [Sub-redes, DNS e servidor web](../docs/labs/05-subnetting-dns-and-web-server/README.md) | Sub-redes de tamanho fixo (/28), IP estático, DNS, serviço HTTP/web | Pendente (EN) |
-| 06 | [VLANs com Router on a Stick](../docs/labs/06-vlan-router-on-a-stick/README.md) | VLAN, trunk, subinterfaces, encapsulamento dot1Q | Pendente (EN) |
-| 07 | [TechNova Solutions](../docs/labs/07-technova-solutions/README.md) | VLAN, sub-redes, filial e matriz, comunicação entre unidades, DHCP | Pendente (EN) |
-| 08 | [OSPF entre 4 cidades (topologia em anel)](../docs/labs/08-ospf/README.md) | OSPF, VLAN, Router on a Stick, DHCP, topologia em anel, diagnóstico | Pendente (EN) |
-| 09 | [Rede OSPF multiárea entre dois locais simulados](../docs/labs/09-ospf-multi-area-network-between-two-simulated-sites/README.md) | OSPF multiárea, área 0, ABR, roteamento intra-área e interárea, VLAN, Router on a Stick, DHCP, diagnóstico | Pendente (EN) |
-| 10 | [Tradução de endereços de rede (NAT)](../docs/labs/10-nat/README.md) | NAT estático, NAT dinâmico, PAT, NAT Overload, ACL, pool NAT | Pendente (EN) |
-| 11 | [Backbone OSPF do Pará (topologia em anel com 10 locais)](../docs/labs/11-para-state-ospf-backbone/README.md) | OSPF de área única (10 roteadores), topologia em anel, VLAN, Router on a Stick, DHCP, NAT/PAT, redistribuição de rota padrão, tolerância a falhas | Pendente (EN) |
+| 01 | [Duas redes, um roteador](docs/laboratorios/01-duas-redes-um-roteador/README.md) | Roteamento, gateway padrão, DHCP, subdivisão de redes | [EN](../docs/labs/01-two-networks-one-router/README.md) |
+| 02 | [Três redes, dois roteadores](docs/laboratorios/02-tres-redes-dois-roteadores/README.md) | Roteamento estático, múltiplos roteadores, DHCP | [EN](../docs/labs/02-three-networks-two-routers/README.md) |
+| 03 | [Filial e matriz](docs/laboratorios/03-interligacao-de-filial-e-matriz/README.md) | Comunicação entre unidades, roteamento estático, DHCP, cliente/servidor | [EN](../docs/labs/03-interconnection-of-branch-with-central-server/README.md) |
+| 04 | [Servidor DNS](docs/laboratorios/04-servidor-dns/README.md) | Resolução DNS, registro A, IP estático, serviço HTTP | [EN](../docs/labs/04-dns-server/README.md) |
+| 05 | [Sub-redes, DNS e servidor web](docs/laboratorios/05-sub-redes-dns-e-servidor-web/README.md) | Sub-redes de tamanho fixo (/28), IP estático, DNS, serviço HTTP/web | [EN](../docs/labs/05-subnetting-dns-and-web-server/README.md) |
+| 06 | [VLANs com Router on a Stick](docs/laboratorios/06-vlan-router-on-a-stick/README.md) | VLAN, trunk, subinterfaces, encapsulamento dot1Q | [EN](../docs/labs/06-vlan-router-on-a-stick/README.md) |
+| 07 | [TechNova Solutions](docs/laboratorios/07-technova-solutions/README.md) | VLAN, sub-redes, filial e matriz, comunicação entre unidades, DHCP | [EN](../docs/labs/07-technova-solutions/README.md) |
+| 08 | [OSPF entre 4 cidades (topologia em anel)](docs/laboratorios/08-ospf/README.md) | OSPF, VLAN, Router on a Stick, DHCP, topologia em anel, diagnóstico | [EN](../docs/labs/08-ospf/README.md) |
+| 09 | [Rede OSPF multiárea entre dois locais simulados](docs/laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/README.md) | OSPF multiárea, área 0, ABR, roteamento intra-área e interárea, VLAN, Router on a Stick, DHCP, diagnóstico | [EN](../docs/labs/09-ospf-multi-area-network-between-two-simulated-sites/README.md) |
+| 10 | [Tradução de endereços de rede (NAT)](docs/laboratorios/10-nat/README.md) | NAT estático, NAT dinâmico, PAT, NAT Overload, ACL, pool NAT | [EN](../docs/labs/10-nat/README.md) |
+| 11 | [Backbone OSPF do Pará (topologia em anel com 10 locais)](docs/laboratorios/11-backbone-ospf-do-para/README.md) | OSPF de área única (10 roteadores), topologia em anel, VLAN, Router on a Stick, DHCP, NAT/PAT, redistribuição de rota padrão, tolerância a falhas | [EN](../docs/labs/11-para-state-ospf-backbone/README.md) |
 
 ## Documentação complementar
 

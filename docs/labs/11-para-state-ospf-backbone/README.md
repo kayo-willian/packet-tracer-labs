@@ -1,6 +1,6 @@
 # Lab 11 — Pará State OSPF Backbone (10-Site Ring Topology + Internet Access via NAT)
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/11-para-state-ospf-backbone.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/11-backbone-ospf-do-para/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/11-para-state-ospf-backbone.pkt) · [Previous lab](../10-nat/README.md)
 
 [Cabling Guide](#cabling-guide) · [IP addressing](#ip-addressing-plan-24) · [OSPF configuration](#ospf-configuration-area-0-all-10-routers) · [Internet access via PAT](#bonus-internet-access-via-nat-pat) · [Errors and Corrections](#errors-and-corrections)
 

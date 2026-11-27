@@ -1,6 +1,6 @@
 # Lab 09 — Configuration transcript
 
-[Lab notes](README.md) · [Original DOCX](../../../resources/09-ospf-multi-area-network-between-two-simulated-sites/configuration.docx)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/09-rede-ospf-multiarea-entre-dois-locais-simulados/configuracao.md) · [Lab notes](README.md) · [Original DOCX](../../../resources/09-ospf-multi-area-network-between-two-simulated-sites/configuration.docx)
 
 ## Switch 1 (Castanhal)
 

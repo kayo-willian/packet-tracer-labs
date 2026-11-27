@@ -1,6 +1,6 @@
 # Lab 10 — Network Address Translation (NAT)
 
-[Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/10-nat.pkt)
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/10-nat/README.md) · [Lab index](../../README.md) · [Repository](../../../README.md) · [Packet Tracer simulation](../../../simulations/10-nat.pkt) · [Previous lab](../09-ospf-multi-area-network-between-two-simulated-sites/README.md) · [Next lab](../11-para-state-ospf-backbone/README.md)
 
 [Static NAT](#part-1--static-nat) · [Dynamic NAT](#part-2--dynamic-nat) · [PAT](#part-3--pat--nat-overload) · [Tests](#testing-the-three-nat-types) · [Troubleshooting](#troubleshooting)
 
